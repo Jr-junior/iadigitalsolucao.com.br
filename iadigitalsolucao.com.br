@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Digital Solução - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>IA Digital Solução</h1>
+        <p>Consultoria em Inteligência Artificial, Tecnologia e Automação</p>
+    </header>
+
+    <section class="hero">
+        <h2>Construindo soluções inteligentes para o seu negócio</h2>
+        <p>Criação de sites, automações, IA aplicada e estratégias digitais.</p>
+        <a href="#contato" class="btn">Entrar em Contato</a>
+    </section>
+
+    <section class="servicos">
+        <h3>Serviços</h3>
+        <ul>
+            <li>Desenvolvimento de Sites</li>
+            <li>Chatbots e Agentes de IA</li>
+            <li>Automação de Processos</li>
+            <li>Consultoria em TI e Sistemas</li>
+        </ul>
+    </section>
+
+    <section id="contato" class="contato">
+        <h3>Contato</h3>
+        <p>Email: contato@iadigitalsolucao.com</p>
+        <p>WhatsApp: (11) 9 9999-9999</p>
+    </section>
+
+    <footer>
+        <p>© 2025 IA Digital Solução - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
